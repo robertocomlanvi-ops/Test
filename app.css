@@ -1,0 +1,11 @@
+.link-nav{
+    gap: 00 40px;
+}
+
+.btn-inscription{
+    gap: 30px;
+}
+
+.btn-inscription button{
+    padding: 10px 25px;
+}
