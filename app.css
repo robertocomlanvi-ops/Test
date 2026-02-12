@@ -9,3 +9,34 @@
 .btn-inscription button{
     padding: 10px 25px;
 }
+
+/* Règle pour rendre le bouton "Inscription" rouge */
+.btn-inscription button:last-child{
+    background-color: #d32f2f !important;
+    border-color: #d32f2f !important;
+    color: #ffffff !important;
+}
+
+.ctn1{
+    background-color: indigo;
+}
+
+.ctn1_text{
+    color: white;
+    margin: auto;
+    padding: 150px;
+
+}
+
+.ctn1_text h1{
+    font-size: 45px;
+}
+
+.ctn1_img img{
+    width: 80%;
+    border-radius: 25px;
+}
+
+.ctn1_img{
+    padding: 80px 50px;
+}

@@ -5,18 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon site</title>
     <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="app.css">
     <script src="bootstrap.bundle.js"></script>
 </head>
 <body>
-    <header class="bg-white shadow-sm sticky-top">
+    <header class="bg-white shadow-sm sticky-top box-header">
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light">
-                <a class="navbar-brand fw-bold" href="#">Neeobar</a>
+                <a class="navbar-brand fw-bold" href="#">Neeoba</a>
 
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"><span class="navbar-toggler-icon"></span></button>
 
-                <div class="collapse navbar-collapse" id="navMenu">
-                    <ul class="navbar-nav ms-auto mb-2">
+                <div class="collapse navbar-collapse nav justify-content-center" id="navMenu">
+                    <ul class="navbar-nav mb-2 link-nav">
                         <li class="nav-item">
                           <a class="nav-link active" href="#">Accueil</a>
                         </li>
@@ -37,10 +38,27 @@
                           <a class="nav-link active" href="#">Contactez-nous</a>
                         </li>
                       </ul>
-          
+                </div>
+                <div class="btn-inscription">
+                  <button type="button" class="btn btn-secondary btn-sm fw-bold">Connexion</button>
+                  <button type="button" class="btn btn-primary btn-sm fw-bold">Inscription</button>
                 </div>
             </nav>
         </div>
     </header>
+
+    <div class="row ctn1">
+      <div class="col-6 ctn1_text">
+         <h1>
+          <b>Avec NEEOBA, transformez vos rêves <b style="color: #008D36;">en réalité dès aujourd'hui !</b></b>
+         </h1>
+         <p class="fw-bold">  Avec NEEOBA, votre épargne prend vie pour concrétiser vos projets personels, qu'il s'agisse d'un voyage, de l'achat de votre promière maison.</p>
+         <button type="button" style="background-color: #008D36; color: white; margin-top: 25px;" class="btn fw-bold">Ouvrir un compte</button> 
+      </div>
+
+      <div class="col-6 ctn1_img">
+        <img src="Neeobar_aff.png" alt="">
+      </div>
+    </div> 
 </body>
 </html>
