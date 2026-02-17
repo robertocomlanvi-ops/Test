@@ -9,7 +9,7 @@
     <script src="bootstrap.bundle.js"></script>
 </head>
 <body>
-    <header class="bg-white shadow-sm sticky-top box-header">
+    <header class="shadow-sm sticky-top box-header">
         <div class="container">
             <nav class="navbar navbar-expand-lg navbar-light">
                 <a class="navbar-brand fw-bold" href="#">Neeoba</a>
@@ -60,5 +60,73 @@
         <img src="Neeobar_aff.png" alt="">
       </div>
     </div> 
+
+    <div class="ctn2">
+      <h1 class="text-center fw-bold text-white"style="margin-top: 50px;">Pourquoi épargné chez <b style="color: #150654;">NEEOBA</b> ?</h1>
+      <p class="text-center fw-bold text-white"style="margin-top: 20px;">Faites le choix de la simplicité et de la sécurité pour vos épargnes.Découvrez les raisons pour lesquelles NEEOBA <br> est la meilleure solution pour atteindre vos objectifs financiers personnels.</p>
+      
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-md-4 mb-4 reveal" data-delay="0.2s">
+            <div type="button" class="card p-3">
+              <b>Simplicité et accessibilité</b>
+              <p>
+                Inscrivez-vous facilement et commencez à épargner pour vos projets en quelques clics. Notre interface conviviale permet à chacun de créer et de gérer ses objectifs financiers de manière intuitive, sans complexité inutile.
+              </p>
+              <a class="link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">S'inscrire maintenant</a>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4 reveal" data-delay="0.2s">
+            <div type="button" class="card p-3">
+              <b>Flexibilité personnalisée</b>
+              <p>
+                NEEOBA vous permet de choisir parmi une gamme variée de projets, allant des voyages aux achats immobiliers en passant par les études. Personnalisez vos objectifs financiers selon vos besoins et suivez vos progrès en temps réel.
+              </p>
+              <a class="link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">S'inscrire maintenant</a>
+            </div>
+          </div>
+          <div class="col-md-4 mb-4 reveal" data-delay="0.2s">
+            <div type="button" class="card p-3">
+              <b>Transparence et sécurité</b>
+              <p>
+                Nous appliquons une commission de seulement 3 % sur chaque retrait, sans frais cachés. De plus, nous nous engageons à protéger vos données personnelles avec des mesures de sécurité avancées, assurant ainsi une gestion sécurisée de vos épargnes.
+              </p>
+              <a class="link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0 link-underline-opacity-75-hover" href="#">S'inscrire maintenant</a>
+            </div>
+          </div>
+        </div>
+      </div>  
+
+      <script>
+        document.addEventListener('DOMContentLoaded', function () {
+        
+          const reveals = document.querySelectorAll('.reveal');
+        
+          const io = new IntersectionObserver((entries, obs) => {
+          
+            entries.forEach((entry, index) => {
+            
+              if (entry.isIntersecting) {
+              
+                const el = entry.target;
+              
+                // delay automatique selon la position
+                setTimeout(() => {
+                  el.classList.add('show');
+                }, index * 200); // 200ms entre chaque
+              
+                obs.unobserve(el);
+              }
+            
+            });
+          
+          }, { threshold: 0.12 });
+        
+          reveals.forEach(r => io.observe(r));
+        
+        });
+      </script>
+
+    </div>
 </body>
 </html>

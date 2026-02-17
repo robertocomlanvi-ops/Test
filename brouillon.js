@@ -154,3 +154,23 @@ Export.table.toDrive({
   description: 'Temperatur-Oueme',
   fileFormat: 'CSV'
 });
+
+
+
+
+<script>
+      document.addEventListener('DOMContentLoaded', function () {
+        const reveals = document.querySelectorAll('.reveal');
+        const io = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        el.style.transitionDelay = el.dataset.delay || '0s';
+        el.classList.add('show');
+        obs.unobserve(el);
+      }
+    });
+        }, { threshold: 0.12 });
+        reveals.forEach(r => io.observe(r));
+        });
+      </script>

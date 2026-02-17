@@ -2,6 +2,19 @@
     gap: 00 40px;
 }
 
+/* Ensure page has no default gaps and header spans full width */
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    width: 100%;
+    left: 0;
+    right: 0;
+    background-color: indigo;
+}
+
 .btn-inscription{
     gap: 30px;
 }
@@ -12,8 +25,8 @@
 
 /* Règle pour rendre le bouton "Inscription" rouge */
 .btn-inscription button:last-child{
-    background-color: #d32f2f !important;
-    border-color: #d32f2f !important;
+    background-color: blue !important;
+    border-color: blue !important;
     color: #ffffff !important;
 }
 
@@ -32,11 +45,42 @@
     font-size: 45px;
 }
 
+.ctn1_text p{
+    font-size: 20px;
+}
+
 .ctn1_img img{
-    width: 80%;
+    width: 90%;
     border-radius: 25px;
 }
 
 .ctn1_img{
     padding: 80px 50px;
+}
+
+.ctn2{
+    padding: 100px 50px;
+    background-color: rgb(2, 2, 20);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: all 0.8s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal div{
+    background-color: rgb(40, 50, 68);
+    color: white;
+    width: 410px;
+    height: 260px;
+}
+.reveal div:hover{
+  background-color: rgb(138, 68, 188);
+  transition: all 1s;
 }
